@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up Page</title>
+    <link rel="stylesheet" href="signup.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="main-container">
+        <form action="#" class="signup_form">
+            <div class="header">
+                 <h2>Welcome to your New Digital World</h2>
+                 <h3>Create your Account</h3>
+            </div>
+           
+            <div class="main-content">
+                <label for="Username">Username:</label>
+                <input type="text" name="Username" placeholder="Enter your Username" required><br>
+                
+                    <label for="password">Password:</label>
+                <input type="password" name="password" placeholder="Password" required><br>
+                <small>*mix of numbers, alphabets, and special characters</small><br>
+                
+               
+                <label for="Email">Email ID:</label>
+                <input type="text" name="Email" required placeholder="Email"><br>
+                <label for="country">Country:</label>
+                <select for="country" id="drop_downmenu" required>
+                        <option value="" selected>Choose your country</option>
+                        <option value="india">India</option>
+                        <option value="canada">Canada</option>
+                        <option value="USA">USA</option>
+                        <option value="France">France</option>
+                        <option value="Spain">Spain</option>
+                </select>
+                <br>
+                
+                <div class="buttons">
+                        <button type="submit" id="account-btn">Create Account Now</button>
+                        <button id="signin-btn">Sign in</button>
+                </div>
+                
+            </div>
+            
+
+        </form>
+    </div>
+</body>
+</html>
